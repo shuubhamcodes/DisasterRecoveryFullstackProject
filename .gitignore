@@ -1,0 +1,41 @@
+# Node modules
+node_modules/
+packages/*/node_modules/
+
+# Build outputs
+dist/
+build/
+coverage/
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+
+# Supabase / Bolt credentials
+supabase/
+*.key
+*.service
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Editor & OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary or lock files
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+package-lock.json
+
+# Internal docs (AI-generated or personal)
+Prompts.md
+Explanation.md
